@@ -1,0 +1,109 @@
+baseURL: "https://abhirupbiswas.github.io/"
+title: Abhirup Biswas
+theme: PaperMod
+
+enableInlineShortcodes: true
+enableRobotsTXT: true
+pagination:
+  pagerSize: 20
+
+taxonomies:
+    tag: tags
+
+menu:
+    main:
+        - name: About
+          url: about/
+          weight: 1
+        - name: Projects
+          url: projects/
+          weight: 2
+        - name: Blogs
+          url: blogs/
+          weight: 3
+        - name: Contact
+          url: contact/
+          weight: 4
+
+params:
+    description: "Abhirup Biswas — 4th-year BS-MS student at IISER Kolkata interested in Observational Astrochemistry, Planetary atmospheres, and Exoplanet Detection."
+    author: Abhirup Biswas
+    # googleAnalyticsID: G-XXXXX
+    DateFormat: January 2006
+    defaultTheme: dark
+    hideFooter: false
+    disableThemeToggle: false
+    ShowShareButtons: false
+    ShowReadingTime: false
+    disableSpecial1stPost: true
+    disableAnchoredHeadings: true
+    ShowPostNavLinks: false
+    ShowBreadCrumbs: false
+    ShowCodeCopyButtons: true
+    ShowAllPagesInArchive: false
+    MainSections: [projects, blogs]
+    ShowToc: false
+    disableScrollToTop: true
+    TocOpen: true
+    ShowWordCount: false
+    UseHugoToc: true
+    comments: false
+    math: true
+    profileMode:
+          enabled: true
+          title: Abhirup Biswas
+          subtitle: "Hi, I am a 4th year BS-MS student at IISER Kolkata majoring in Physics, curious about terrestrial planets, exoplanets, and the atmospheres that shape them. I'm also a big fan of nature documentaries, especially those narrated by Sir David Attenborough."
+          imageUrl: picture.jpeg
+          imageTitle: Abhirup Biswas
+          imageWidth: 160
+          imageHeight: 160
+          buttons:
+            - name: About
+              url: about/
+            - name: Projects
+              url: projects/
+            - name: Blogs
+              url: blogs/
+            - name: Contact
+              url: contact/
+
+    socialIcons:
+        - name: Email
+          url: mailto:ab23ms103@iiserkol.ac.in
+        - name: LinkedIn
+          url: https://www.linkedin.com/in/abhirup2005/
+        - name: GitHub
+          url: https://github.com/abhirupbiswas
+        - name: CV
+          url: CV.pdf
+        - name: Location
+          title: Contact
+          url: contact/
+        # Uncomment below whenever you want to add CV, Google Scholar, or ORCID:
+        # - name: Google Scholar
+        #   url: https://scholar.google.com/citations?user=YOUR_ID
+        # - name: ORCID
+        #   url: https://orcid.org/YOUR_ID
+
+    assets:
+        disableScrollBarStyle: true
+    cover:
+        hiddenInList: false
+        hiddenInSingle: true
+    label:
+      text: Abhirup Biswas
+      icon: favicon.ico
+      iconHeight: 18
+
+markup:
+    goldmark:
+        renderer:
+            unsafe: true
+    highlight:
+        guessSyntax: true
+        noClasses: false
+        style: xcode
+    tableOfContents:
+        endLevel: 2
+        ordered: false
+        startLevel: 2
