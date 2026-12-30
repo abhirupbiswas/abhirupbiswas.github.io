@@ -1,6 +1,6 @@
-# Abhirup Biswas — Personal Academic Website
+# Personal Academic Website
 
-Personal academic website for Abhirup Biswas (4th-year BS-MS student at IISER Kolkata), built with [Hugo](https://gohugo.io/) and deployed on GitHub Pages.
+This is my personal website built with [Hugo](https://gohugo.io/) and deployed on GitHub Pages.
 
 ## Local Preview
 
@@ -14,7 +14,7 @@ Open `http://localhost:1313` in your browser to preview changes live.
 
 ## Deploying to GitHub Pages
 
-1. Push the contents of this folder to your `abhirupbiswas.github.io` repository on GitHub (on the `main` branch).
+1. Push the contents of this folder to your repository on GitHub (on the `main` branch).
 2. In your repository on GitHub, go to **Settings → Pages**.
 3. Under **Build and deployment → Source**, select **GitHub Actions**.
 4. The included workflow (`.github/workflows/hugo.yml`) will automatically build and publish your site whenever you push to `main`.
